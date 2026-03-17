@@ -1,0 +1,23 @@
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+}
+.all {
+	display: grid;
+	grid-template-areas:
+		"u d t"
+		"q c s"
+		"ss h n";
+	gap: 8px;
+}
+.green {
+	background-color: green;
+}
+.red {
+	background-color: red;
+}
+button {
+	padding: 50px;
+}
